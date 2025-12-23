@@ -1,0 +1,18 @@
+name: intrusion_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - matplotlib
+  - scikit-learn
+  - jupyter
+  - ipykernel
+  - notebook
+  - seaborn
+  - pip
+  - pip:
+    - notebook
+    - ipykernel
